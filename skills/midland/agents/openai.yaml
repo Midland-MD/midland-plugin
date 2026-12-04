@@ -2,5 +2,12 @@ interface:
   display_name: "Midland"
   short_description: "Answer from your team's shared context first"
   default_prompt: "Use $midland to check what our team decided about this."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "midland"
+      description: "Midland MCP server"
+      transport: "streamable_http"
+      url: "https://console.midland.md/api/mcp"
 policy:
   allow_implicit_invocation: true

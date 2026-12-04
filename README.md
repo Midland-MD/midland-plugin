@@ -35,8 +35,12 @@ Then sign in (below).
 
 ### Cursor
 
-Add this repository, `Midland-MD/midland-plugin`, as a plugin source in
-Cursor's plugin settings, then install **Midland**.
+Clone this repository into Cursor's local plugin folder, then reload Cursor:
+
+```
+mkdir -p ~/.cursor/plugins/local
+git clone https://github.com/Midland-MD/midland-plugin.git ~/.cursor/plugins/local/midland
+```
 
 ## Sign in
 
