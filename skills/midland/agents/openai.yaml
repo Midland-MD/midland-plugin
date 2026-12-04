@@ -1,0 +1,6 @@
+interface:
+  display_name: "Midland"
+  short_description: "Answer from your team's shared context first"
+  default_prompt: "Use $midland to check what our team decided about this."
+policy:
+  allow_implicit_invocation: true

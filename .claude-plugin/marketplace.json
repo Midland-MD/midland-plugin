@@ -1,0 +1,16 @@
+{
+  "name": "midland",
+  "owner": {
+    "name": "Midland",
+    "url": "https://midland.md"
+  },
+  "description": "Midland's plugin marketplace.",
+  "plugins": [
+    {
+      "name": "midland",
+      "source": "./",
+      "description": "Your team's shared context in every agent: decisions, definitions, numbers and ways of working, served by Midland. Adds the Midland server and a skill that sends your agent there first.",
+      "category": "productivity"
+    }
+  ]
+}

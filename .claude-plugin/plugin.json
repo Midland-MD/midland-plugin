@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "midland",
+  "displayName": "Midland",
+  "version": "0.1.0",
+  "description": "Your team's shared context in every agent: decisions, definitions, numbers and ways of working, served by Midland. Adds the Midland server and a skill that sends your agent there first.",
+  "author": {
+    "name": "Midland",
+    "url": "https://midland.md"
+  },
+  "homepage": "https://midland.md",
+  "repository": "https://github.com/Midland-MD/midland-plugin",
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "knowledge",
+    "team",
+    "mcp",
+    "skills",
+    "decisions"
+  ],
+  "privacyPolicyUrl": "https://midland.md/privacy"
+}
