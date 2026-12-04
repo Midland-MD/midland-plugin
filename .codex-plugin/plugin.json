@@ -1,0 +1,34 @@
+{
+  "name": "midland",
+  "version": "0.1.0",
+  "description": "Your team's shared context in every agent: decisions, definitions, numbers and ways of working, served by Midland. Adds the Midland server and a skill that sends your agent there first.",
+  "author": {
+    "name": "Midland",
+    "url": "https://midland.md"
+  },
+  "homepage": "https://midland.md",
+  "repository": "https://github.com/Midland-MD/midland-plugin",
+  "license": "MIT",
+  "keywords": ["context", "knowledge", "team", "mcp", "skills", "decisions"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Midland",
+    "shortDescription": "Your team's shared context in every agent",
+    "longDescription": "Midland keeps what your team knows in one place: the decisions you made, what your words mean, the numbers you track, and how you do things. Every agent your team uses reads it, so nobody pastes the same background into each chat. This plugin connects Midland and adds a skill that sends your agent there first, and offers to save what is worth keeping.",
+    "developerName": "Midland",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://midland.md",
+    "privacyPolicyURL": "https://midland.md/privacy",
+    "termsOfServiceURL": "https://midland.md/terms",
+    "defaultPrompt": [
+      "What did our team decide about pricing?",
+      "What do we mean by an active customer?",
+      "Save this decision to Midland for the team."
+    ],
+    "brandColor": "#151716",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

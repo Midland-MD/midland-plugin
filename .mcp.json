@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "midland": {
+      "type": "http",
+      "url": "https://console.midland.md/api/mcp"
+    }
+  }
+}
